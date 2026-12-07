@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Log in · IDN Koprasi</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="index.html">
+        <img src="logo.svg" alt="" width="44" height="44">
+        <span><b>IDN Koprasi</b><small>Koperasi camilan Nusantara</small></span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html">Beranda</a>
+        <a href="order.html">Order</a>
+        <a href="register.html">Register</a>
+        <a href="login.html" aria-current="page">Log in</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="auth">
+      <div class="head"><div><h1>Log in</h1><p class="lede">Choose your account type.</p></div></div>
+      <div class="panel">
+        <!-- Radio buttons switch between the two forms with CSS only -->
+        <input class="tab-radio" type="radio" name="tab" id="tab-buyer" checked>
+        <input class="tab-radio" type="radio" name="tab" id="tab-admin">
+        <div class="tabs">
+          <label for="tab-buyer">Pembeli</label>
+          <label for="tab-admin">Admin</label>
+        </div>
+
+        <!-- Buyer login. In a static site this just opens the buyer page.
+             With a backend, change action to your login endpoint (e.g. /login) and method to post. -->
+        <form class="stack form-buyer" action="buyer.html" method="get">
+          <label for="b-email">Email<input id="b-email" name="email" type="email" required placeholder="siti@example.com" autocomplete="email"></label>
+          <label for="b-pass">Password<input id="b-pass" name="password" type="password" required autocomplete="current-password"></label>
+          <button class="btn full" type="submit">Log in as buyer</button>
+          <p class="meta" style="margin:0">New here? <a href="register.html">Create a buyer account</a></p>
+        </form>
+
+        <!-- Admin login. With a backend, point action at /admin/login (method post). -->
+        <form class="stack form-admin" action="admin.html" method="get">
+          <label for="a-user">Admin username<input id="a-user" name="username" required placeholder="admin.koperasi" autocomplete="username"></label>
+          <label for="a-pass">Password<input id="a-pass" name="password" type="password" required autocomplete="current-password"></label>
+          <button class="btn full" type="submit">Log in as administrator</button>
+          <p class="meta" style="margin:0">Admin accounts are created by the cooperative board.</p>
+        </form>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 IDN Koprasi · Koperasi Produsen Camilan Indonesia</span>
+      <span>Jl. Merdeka No. 45, Jakarta · Payment by bank transfer after order confirmation</span>
+    </div>
+  </footer>
+</body>
+</html>

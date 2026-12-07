@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Place an order · IDN Koprasi</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="index.html">
+        <img src="logo.svg" alt="" width="44" height="44">
+        <span><b>IDN Koprasi</b><small>Koperasi camilan Nusantara</small></span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html">Beranda</a>
+        <a href="order.html" aria-current="page">Order</a>
+        <a href="register.html">Register</a>
+        <a href="login.html">Log in</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="head"><div><h1>Place an order</h1><p class="lede">Choose your snacks, then tell us who is ordering and who will receive the package. The admin will confirm the order and the total by WhatsApp.</p></div></div>
+
+    <!-- With a backend, change action to your order endpoint (e.g. /orders) and method to post. -->
+    <form class="cols" action="order-success.html" method="get">
+      <div class="stack" style="min-width:0">
+        <fieldset class="panel">
+          <legend>1. Snacks</legend>
+          <p class="meta" style="margin:0">Enter how many packs you want of each product. Leave 0 for the ones you don't need.</p>
+          <div class="olist">
+          <div class="orow" id="p-1">
+            <div class="pname"><span class="thumb" aria-hidden="true" style="background-image:url(images/chitato-sapi-panggang.jpg),url(images/chitato-sapi-panggang.svg)"></span><span><b>Chitato Sapi Panggang</b><span class="meta">68 g · Rp 11.500</span></span></div>
+            <label class="qtylabel" for="q-1">Qty<input id="q-1" name="qty_1" type="number" min="0" max="40" value="0" inputmode="numeric"></label>
+          </div>
+          <div class="orow" id="p-2">
+            <div class="pname"><span class="thumb" aria-hidden="true" style="background-image:url(images/qtela-singkong-original.jpg),url(images/qtela-singkong-original.svg)"></span><span><b>Qtela Singkong Original</b><span class="meta">60 g · Rp 8.000</span></span></div>
+            <label class="qtylabel" for="q-2">Qty<input id="q-2" name="qty_2" type="number" min="0" max="35" value="0" inputmode="numeric"></label>
+          </div>
+          <div class="orow" id="p-3">
+            <div class="pname"><span class="thumb" aria-hidden="true" style="background-image:url(images/piattos-keju.jpg),url(images/piattos-keju.svg)"></span><span><b>Piattos Keju</b><span class="meta">68 g · Rp 10.500</span></span></div>
+            <label class="qtylabel" for="q-3">Qty<input id="q-3" name="qty_3" type="number" min="0" max="30" value="0" inputmode="numeric"></label>
+          </div>
+          <div class="orow" id="p-4">
+            <div class="pname"><span class="thumb" aria-hidden="true" style="background-image:url(images/taro-net-seaweed.jpg),url(images/taro-net-seaweed.svg)"></span><span><b>Taro Net Seaweed</b><span class="meta">65 g · Rp 8.500</span></span></div>
+            <label class="qtylabel" for="q-4">Qty<input id="q-4" name="qty_4" type="number" min="0" max="30" value="0" inputmode="numeric"></label>
+          </div>
+          <div class="orow" id="p-5">
+            <div class="pname"><span class="thumb" aria-hidden="true" style="background-image:url(images/tango-wafer-cokelat.jpg),url(images/tango-wafer-cokelat.svg)"></span><span><b>Tango Wafer Cokelat</b><span class="meta">130 g · Rp 9.500</span></span></div>
+            <label class="qtylabel" for="q-5">Qty<input id="q-5" name="qty_5" type="number" min="0" max="25" value="0" inputmode="numeric"></label>
+          </div>
+          <div class="orow" id="p-6">
+            <div class="pname"><span class="thumb" aria-hidden="true" style="background-image:url(images/beng-beng.jpg),url(images/beng-beng.svg)"></span><span><b>Beng-Beng</b><span class="meta">20 g · Rp 2.500</span></span></div>
+            <label class="qtylabel" for="q-6">Qty<input id="q-6" name="qty_6" type="number" min="0" max="60" value="0" inputmode="numeric"></label>
+          </div>
+          <div class="orow" id="p-7">
+            <div class="pname"><span class="thumb" aria-hidden="true" style="background-image:url(images/good-time-chocochips.jpg),url(images/good-time-chocochips.svg)"></span><span><b>Good Time Chocochips</b><span class="meta">72 g · Rp 9.000</span></span></div>
+            <label class="qtylabel" for="q-7">Qty<input id="q-7" name="qty_7" type="number" min="0" max="28" value="0" inputmode="numeric"></label>
+          </div>
+          <div class="orow" id="p-8">
+            <div class="pname"><span class="thumb" aria-hidden="true" style="background-image:url(images/garuda-kacang-kulit.jpg),url(images/garuda-kacang-kulit.svg)"></span><span><b>Garuda Kacang Kulit</b><span class="meta">100 g · Rp 10.000</span></span></div>
+            <label class="qtylabel" for="q-8">Qty<input id="q-8" name="qty_8" type="number" min="0" max="32" value="0" inputmode="numeric"></label>
+          </div>
+          </div>
+        </fieldset>
+
+        <fieldset class="panel">
+          <legend>2. Delivery</legend>
+          <div class="form-grid">
+            <label class="full" for="o-address">Delivery address<textarea id="o-address" name="address" rows="2" required placeholder="Jl. Melati No. 12, Bandung, Jawa Barat 40115"></textarea></label>
+            <div class="full radios" role="radiogroup" aria-label="Delivery method">
+              <label class="check" for="o-ship"><input id="o-ship" type="radio" name="delivery" value="courier" checked> Di Antar Sampai Asrama/Kelas Tujuan, cost confirmed by WhatsApp</label>
+              <label class="check" for="o-pick"><input id="o-pick" type="radio" name="delivery" value="pickup"> Langsung Ambil Di IDN Koprasi</label>
+            </div>
+            <label class="full" for="o-note">Catatan (optional)<textarea id="o-note" name="note" rows="2" placeholder="Catatan Untuk Penjual."></textarea></label>
+          </div>
+        </fieldset>
+      </div>
+
+      <aside class="panel" aria-label="Order details">
+        <h2>3. Your details</h2>
+        <label for="o-buyer">Nama Pembeli<input id="o-buyer" name="buyer_name" required maxlength="80" autocomplete="name" placeholder="Siti Rahmawati"></label>
+        <label for="o-recipient">Untuk Siapa<input id="o-recipient" name="recipient_name" required maxlength="80" placeholder="Ibu Aminah"></label>
+        <span class="hint">Who will receive the package. Enter your own name again if it's for you.</span>
+        <label for="o-wa">WhatsApp number<input id="o-wa" name="whatsapp" type="tel" required inputmode="tel" autocomplete="tel"
+          pattern="(\+62|62|0)[ \-]?8[0-9 \-]{7,14}" placeholder="0812 3456 7890"></label>
+        <span class="hint">Indonesian mobile number starting with 08, 62 or +62. We'll send the order confirmation and total here.</span>
+        <button class="btn full" type="submit">Pesan Sekarang</button>
+        <p class="meta" style="margin:0">Payment by bank transfer after the admin confirms your order.</p>
+      </aside>
+    </form>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 IDN Koprasi · Koperasi Produsen Camilan Indonesia</span>
+      <span>Bekasi · Payment by bank transfer after order confirmation</span>
+    </div>
+  </footer>
+</body>
+</html>

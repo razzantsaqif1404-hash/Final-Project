@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My account · IDN Koprasi</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="index.html">
+        <img src="logo.svg" alt="" width="44" height="44">
+        <span><b>IDN Koprasi</b><small>Koperasi camilan Nusantara</small></span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html">Shop</a>
+        <a href="order.html">Order</a>
+        <a href="buyer.html" aria-current="page">My account</a>
+        <a href="login.html">Log out</a>
+        <span class="role">Buyer</span>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="head"><div><h1>Halo, Siti</h1><p class="lede">Your cart, your orders and your delivery details.</p></div></div>
+    <div class="cols">
+      <div class="stack" style="min-width:0">
+        <h2>My orders</h2>
+        <div class="order">
+          <div class="top"><strong>4 Dec 2026, 09:12</strong><span class="status new">New</span></div>
+          <ul><li>2 × Chitato Sapi Panggang — Rp 23.000</li><li>1 × Tango Wafer Cokelat — Rp 9.500</li></ul>
+          <div class="total"><span>Total</span><span>Rp 32.500</span></div>
+        </div>
+        <div class="order">
+          <div class="top"><strong>18 Nov 2026, 14:30</strong><span class="status sent">Sent</span></div>
+          <ul><li>2 × Taro Net Seaweed — Rp 17.000</li><li>1 × Qtela Singkong Original — Rp 8.000</li></ul>
+          <div class="total"><span>Total</span><span>Rp 25.000</span></div>
+        </div>
+
+        <h2 class="section">Delivery details</h2>
+        <form class="panel" action="buyer.html" method="get">
+          <div class="form-grid">
+            <label for="d-name">Name<input id="d-name" name="name" value="Siti Rahmawati"></label>
+            <label for="d-phone">WhatsApp<input id="d-phone" name="phone" type="tel" value="0812 3456 7890"></label>
+            <label class="full" for="d-addr">Address<textarea id="d-addr" name="address" rows="2">Jl. Melati No. 12, Bandung, Jawa Barat 40115</textarea></label>
+          </div>
+          <button class="btn" type="submit">Save details</button>
+        </form>
+      </div>
+
+      <aside class="panel" aria-label="Cart">
+        <h2>Your cart</h2>
+        <div class="cartline"><div><b>Piattos Keju</b><div class="meta">2 × Rp 10.500</div></div><span class="num">Rp 21.000</span></div>
+        <div class="cartline"><div><b>Beng-Beng</b><div class="meta">4 × Rp 2.500</div></div><span class="num">Rp 10.000</span></div>
+        <div class="total"><span>Total</span><span>Rp 31.000</span></div>
+        <a class="btn full" href="order.html">Continue to order</a>
+        <p class="meta" style="margin:0">Pay by bank transfer to the cooperative after the admin confirms your order.</p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 IDN Koprasi · Koperasi Produsen Camilan Indonesia</span>
+      <span>Jl. Merdeka No. 45, Jakarta · Payment by bank transfer after order confirmation</span>
+    </div>
+  </footer>
+</body>
+</html>

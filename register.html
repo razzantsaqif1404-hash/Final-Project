@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Register · IDN Koprasi</title>
+  <link rel="icon" href="logo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap bar">
+      <a class="brand" href="index.html">
+        <img src="logo.svg" alt="" width="44" height="44">
+        <span><b>IDN Koprasi</b><small>Koperasi camilan Nusantara</small></span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="index.html">Beranda</a>
+        <a href="order.html">Order</a>
+        <a href="register.html" aria-current="page">Register</a>
+        <a href="login.html">Log in</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div class="auth">
+      <div class="head"><div><h1>Create a buyer account</h1><p class="lede">Order your favourite Indomaret snacks through the cooperative.</p></div></div>
+      <!-- With a backend, change action to your register endpoint (e.g. /register) and method to post. -->
+      <form class="panel" action="buyer.html" method="get">
+        <div class="form-grid">
+          <label class="full" for="r-name">Full name<input id="r-name" name="name" required placeholder="Siti Rahmawati" autocomplete="name"></label>
+          <label for="r-email">Email<input id="r-email" name="email" type="email" required placeholder="siti@example.com" autocomplete="email"></label>
+          <label for="r-phone">WhatsApp number<input id="r-phone" name="phone" type="tel" required placeholder="0812 3456 7890" autocomplete="tel"></label>
+          <label class="full" for="r-address">Delivery address<textarea id="r-address" name="address" rows="2" required placeholder="Jl. Melati No. 12, Bandung, Jawa Barat 40115"></textarea></label>
+          <label for="r-pass">Password<input id="r-pass" name="password" type="password" required minlength="8" autocomplete="new-password"></label>
+          <label for="r-pass2">Repeat password<input id="r-pass2" name="password2" type="password" required minlength="8" autocomplete="new-password"></label>
+          <label class="check full" for="r-member"><input id="r-member" name="member" type="checkbox"> I'm a cooperative member (anggota koperasi)</label>
+        </div>
+        <button class="btn full" type="submit">Create account</button>
+        <p class="meta" style="margin:0">Already have an account? <a href="login.html">Log in</a></p>
+      </form>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 IDN Koprasi · Koperasi Produsen Camilan Indonesia</span>
+      <span>Jl. Merdeka No. 45, Jakarta · Payment by bank transfer after order confirmation</span>
+    </div>
+  </footer>
+</body>
+</html>

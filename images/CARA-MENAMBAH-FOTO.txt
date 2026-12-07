@@ -1,0 +1,22 @@
+CARA MENAMBAHKAN FOTO PRODUK ASLI
+=================================
+
+Setiap produk sudah punya gambar ilustrasi (.svg) di folder ini.
+Untuk memakai foto asli, simpan foto di folder "images" ini dengan nama
+PERSIS seperti di bawah, dalam format .jpg:
+
+  chitato-sapi-panggang.jpg
+  qtela-singkong-original.jpg
+  piattos-keju.jpg
+  taro-net-seaweed.jpg
+  tango-wafer-cokelat.jpg
+  beng-beng.jpg
+  good-time-chocochips.jpg
+  garuda-kacang-kulit.jpg
+
+Foto langsung muncul di halaman Shop, Admin, dan Order tanpa mengubah kode.
+Kalau file .jpg tidak ada, website otomatis menampilkan ilustrasi .svg.
+
+Tips: pakai foto rasio 4:3 (misalnya 800 x 600 piksel). Paling aman memakai
+foto yang Anda ambil sendiri (misalnya foto produk yang dibeli di Indomaret),
+atau foto dari pemilik merek yang memang boleh dipakai.
